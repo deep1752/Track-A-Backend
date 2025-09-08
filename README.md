@@ -42,16 +42,12 @@ The application uses Express.js for the web framework and Mongoose for interacti
 
 ### Production
 
-1.  **Deploy the application** to your chosen hosting environment.
-2.  **Configure environment variables** for the production environment (e.g., database connection string, port, API keys). Ensure your `.env` file is not committed to version control.
-3.  **Install dependencies:**
-    ```bash
-    npm install --production
-    ```
-4.  **Start the production server:**
-    ```bash
-    npm start
-    ```
+The project is deployed on Render.
+
+*   **Live API URL:** `https://track-a-backend.onrender.com`
+*   **Deployment:** Follow standard deployment procedures for Render. Ensure environment variables (e.g., `MONGO_URI`, `PORT`) are correctly configured in the Render dashboard.
+*   **Dependencies:** `npm install --production`
+*   **Start command:** `npm start`
 
 ## Schema
 
