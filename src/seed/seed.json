@@ -1,0 +1,90 @@
+{
+  "name": "Deepak Kumawat",
+  "email": "deepakkumawat1751@gmail.com",
+  "education": [
+    {
+      "school": "SGVU",
+      "degree": "Master of Computer Applications (MCA)",
+      "from": "2025",
+      "to": "pursuing"
+    }
+  ],
+  "skills": [
+    "HTML",
+    "CSS",
+    "JavaScript",
+    "React.js",
+    "Next.js",
+    "Node.js",
+    "Express.js",
+    "REST APIs",
+    "JWT Authentication",
+    "Python FastAPI",
+    "MongoDB",
+    "SQL",
+    "Git",
+    "GitHub",
+    "Postman",
+    "Stripe",
+    "Render",
+    "Vercel"
+  ],
+  "projects": [
+    {
+      "title": "Me API Playground",
+      "description": "A small backend + frontend to expose my profile and projects.",
+      "links": {
+        "github": "https://github.com/you/me-api-playground"
+      },
+      "skills": ["Node.js", "Express.js", "MongoDB"]
+    },
+    {
+      "title": "EduVertas – Learning Management Platform",
+      "description": "Full-stack education platform for managing online courses, memberships, and student records. Includes secure student registration/login, course-based video access, fee & attendance tracking, document upload, and an admin panel for managing courses, memberships, staff, enquiries, banners, FAQs, and content.",
+      "links": {
+        "live": "https://eduv-react.vercel.app",
+        "github": "https://github.com/deep1752/eduv-node"
+      },
+      "skills": ["MongoDB", "Express.js", "React.js", "Node.js"]
+    },
+    {
+      "title": "DryMate – Organic Farming Site",
+      "description": "Full-stack web platform to showcase and sell organic mushroom products. Includes user registration for farming training, and an admin panel for managing products, orders, and content updates.",
+      "links": {
+        "live": "https://www.drymatemushrooms.in/",
+        "github": "https://github.com/deep1752/drymate-fastapi"
+      },
+      "skills": [
+        "Node.js",
+        "Express.js",
+        "Next.js",
+        "Stripe",
+        "MongoDB",
+        "FastAPI"
+      ]
+    },
+    {
+      "title": "E-commerce Web App",
+      "description": "Responsive shopping platform with secure user authentication, product catalog, cart, wishlist, integrated payments, and real-time updates. Includes an admin dashboard for product CRUD, order tracking, inventory management, and role-based access control.",
+      "links": {
+        "live": "https://e-shop-master-khaki.vercel.app/",
+        "github": "https://github.com/deep1752/E-Shop-Api"
+      },
+      "skills": ["Node.js", "Express.js", "Next.js", "Stripe", "MongoDB"]
+    }
+  ],
+  "work": [
+    {
+      "company": "Doomshell Softwares Pvt Ltd, Jaipur",
+      "role": "MERN Stack Developer Intern",
+      "from": "June 2025",
+      "to": "Present",
+      "description": "Developed and deployed full-stack web apps using MongoDB, Express.js, React.js, Node.js (MERN stack), improving performance and maintainability. Delivered 2 live projects (EduVertas, DryMate) with secure authentication, RESTful APIs, and responsive UI, achieving 20% faster user onboarding. Collaborated in Agile teams (sprint planning, stand-ups, iterative releases), reduced development cycle time by 15%. Supported code reviews, debugging, and feature enhancements, ensuring clean, scalable, high-quality code."
+    }
+  ],
+  "links": {
+    "github": "https://github.com/deep1752",
+    "linkedin": "https://www.linkedin.com/in/deepak-kumawat-a96831362",
+    "portfolio": "https://my-portfolio-phi-ten-90.vercel.app"
+  }
+}
