@@ -49,6 +49,7 @@ The project is deployed on Render.
 *   **Dependencies:** `npm install --production`
 *   **Start command:** `npm start`
 
+
 ## Schema
 
 The primary data model is `Profile`, which represents a user's professional profile. It includes fields for:

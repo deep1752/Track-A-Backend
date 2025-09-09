@@ -4,9 +4,7 @@
   "education": [
     {
       "school": "SGVU",
-      "degree": "Master of Computer Applications (MCA)",
-      "from": "2025",
-      "to": "pursuing"
+      "degree": "Master of Computer Applications (MCA)"
     }
   ],
   "skills": [
@@ -30,14 +28,6 @@
     "Vercel"
   ],
   "projects": [
-    {
-      "title": "Me API Playground",
-      "description": "A small backend + frontend to expose my profile and projects.",
-      "links": {
-        "github": "https://github.com/you/me-api-playground"
-      },
-      "skills": ["Node.js", "Express.js", "MongoDB"]
-    },
     {
       "title": "EduVertas – Learning Management Platform",
       "description": "Full-stack education platform for managing online courses, memberships, and student records. Includes secure student registration/login, course-based video access, fee & attendance tracking, document upload, and an admin panel for managing courses, memberships, staff, enquiries, banners, FAQs, and content.",
